@@ -1,0 +1,32 @@
+.primary_btn{
+    padding : 10px 18px;
+    background-color: black;
+    color: white;
+    min-width: 220px; 
+    border: 1px solid black;
+    border-radius: 5px; 
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    justify-content: center;  
+    font-weight: bold;
+}
+
+.outline_btn{
+    padding : 10px 18px;
+    background-color: white;
+    color: black;
+    min-width: 220px; 
+    border: 1px solid black;
+    border-radius: 5px; 
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    justify-content: center; 
+    width: 100%; 
+    font-weight: bold  ;
+}
